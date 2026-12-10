@@ -1,6 +1,6 @@
 module cosmossdk.io/api
 
-go 1.20
+go 1.26.0
 
 require (
 	github.com/cosmos/cosmos-proto v1.0.0-beta.3
@@ -15,6 +15,6 @@ require (
 	github.com/google/go-cmp v0.5.9 // indirect
 	golang.org/x/exp v0.0.0-20230131160201-f062dba9d201 // indirect
 	golang.org/x/net v0.9.0 // indirect
-	golang.org/x/sys v0.7.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/text v0.9.0 // indirect
 )
